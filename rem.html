@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Reminder App</title>
+    <style>
+        body {
+            font-family: Arial;
+            padding: 20px;
+            background-color: #cc8989;
+        }
+
+        .timeInput {
+            margin-top: 20px;
+            width: 60px;
+        }
+
+        button {
+            margin-top: 40px;
+            padding: 10px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .container {
+            max-width: 400px;
+            margin: auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h2>⏰ Reminder App</h2>
+        <label>Reminder Message:</label>
+        <input type="text" id="message" placeholder="It's time to break" /><br>
+
+        <div style="margin-top: 10px;"><label>set remainder for delay</label></div>
+        <div>
+        <label>Hours:</label>
+        <input type="number" class="timeInput" id="delayHours" value="0" min="0" />
+        <label>Minutes:</label>
+        <input type="number" class="timeInput" id="delayMin" value="0" min="0" />
+        <label>Seconds:</label>
+        <input type="number" class="timeInput" id="delaySec" value="0" min="0" />
+        </div>
+
+        <button onclick="setReminder()">Set Reminder</button>
+    </div>
+
+    <script src="rem.js"></script>
+</body>
+
+</html>
